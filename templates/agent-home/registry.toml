@@ -1,0 +1,21 @@
+# Project registry (core/RULES.md, R3). A new project first gets a section here and a line in wiki/projects.md.
+# Keys with non-Latin letters go in quotes: [project."проект"]. Paths use forward slashes.
+
+[machines.this]
+title = "the user's work machine"
+role = "work and editing; not for round-the-clock services"
+
+# [machines.server1]
+# title = "home server / VPS"
+# role = "background jobs, bots"
+# access = "ssh by key"
+
+# [project.example]
+# title = "what it is and why"
+# created = "2026-01-31"      # creation date
+# machine = "this"
+# path = "~/projects/example"
+# class = "code"              # strict | code | text
+# status = "active"           # active | lab | archive
+# wiki = "wiki/projects/example.md"
+# secrets_file = "secrets/env.d/example.env"   # if any

@@ -1,0 +1,23 @@
+# Harness state. Read at the start of every session (core/SELF-IMPROVEMENT.md, section 1).
+# Dates are "YYYY-MM-DD". An empty string means "not yet".
+
+[base]
+source = ""            # address of the kit it was installed from
+version = ""           # version number from the kit's CHANGELOG.md, for example "0.4"
+commit = ""            # commit hash if the kit is in git; otherwise empty
+installed = ""         # installation date
+
+[review]
+last_review = ""            # date of the last review; on a new installation = installation date
+counted_projects = []       # names of projects from registry.toml already counted by a review
+postponed_until = ""        # don't offer a review before this date
+review_every_days = 7       # review when at least this many days have passed
+review_every_projects = 5   # ... or at least this many uncounted projects appeared
+review_every_errors = 10    # ... or at least this many unreviewed errors
+
+[reminders]
+remind_days_before = 2      # general "remind N days before or fewer"; an entry may have its own
+
+[style]
+language = ""                      # answer language; empty = the user's language
+answer_end = "remaining-options"   # "remaining-options" | "free" (core/RULES.md, R11)

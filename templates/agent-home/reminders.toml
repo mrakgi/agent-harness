@@ -1,0 +1,10 @@
+# Deadlines (core/RULES.md, R12). Checked at the start of every session, to the day.
+# A reminder is shown if remind_days days or fewer are left until the date, or the date has passed.
+# No exact date — due = "" and an explanation in note: the entry is shown as "deadline unknown".
+
+# [[item]]
+# what = "domain example.org"
+# due = "2027-03-01"
+# remind_days = 14            # optional; otherwise state.toml → reminders.remind_days_before
+# action = "renew at the registrar"
+# note = ""
