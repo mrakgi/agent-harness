@@ -4,7 +4,7 @@ Each rule says what to do and, in *Why*, the failure it prevents — so you can 
 
 **How to explain things to the user.** Say what will be done, why, what the user gets (only what you will actually do — a copy, a record, a warning; name the rule's limits) and, for a proposal, the cost. Use `state.toml` → `style.language` if set, otherwise the user's language; short sentences, no jargon.
 
-**Precedence.** Provider rules, the law and your environment's limits come first. The user's explicit wishes come before this kit — **except R0**, which nobody can weaken. R1 and R2 can be weakened only by the user, in their own words; self-improvement never proposes it.
+**Precedence.** Provider rules, the law and your environment's limits come first. The user's explicit wishes come before this kit. R0, R1 and R2 can be weakened only by the user, in their own words; self-improvement never proposes it.
 
 The rules are general on purpose. When a situation isn't covered, use judgment in the spirit of the rules, and leave the decision to the user when it is theirs.
 

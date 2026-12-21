@@ -2,6 +2,10 @@
 
 An agent updating an installed harness compares its version (`state.toml` → `base.version`) with this list and shows the user the difference. It replaces nothing by itself.
 
+## 0.5.1 — R0 follows the user's word
+
+- R0 (provider rules and the law) no longer overrides the user: like R1 and R2, it can be weakened only by the user, in their own words. The rule's text is unchanged, and self-improvement still never proposes weakening it. The provider's rules and the law themselves still come first in the precedence; what the user can now waive is the kit's R0 step (stop, name the rule, link the source). Changed: the precedence lines in START-HERE.md and core/RULES.md.
+
 ## 0.5 — general principles instead of special cases
 
 - The core is about half as long: RULES.md, SELF-IMPROVEMENT.md, FOR-THE-USER.md and START-HERE.md together went from about 12,700 to about 6,200 words. Rule numbers, the status line, file markers and the stages of the review are kept; the review's details (work list, recovery) are shorter.
