@@ -8,12 +8,6 @@ Each block: **what happens**, **why**, and an **example**.
 
 ## Rules (RULES.md)
 
-### R0. Provider rules and the law come first
-
-- **What happens:** before doing something that might break the AI company's rules or the law, the agent stops and names the rule, with a link it has actually read — or says honestly that it couldn't check.
-- **Why:** you don't have to know every provider's terms, and a made-up link is worse than "I don't know".
-- **Example:** you ask it to collect one AI's answers to train another. It checks that provider's terms first and tells you what they allow, quoting the lines it read.
-
 ### R1. Irreversible and external actions — only with your "yes"
 
 - **What happens:** before deleting, sending, publishing, paying or giving your files to another service, the agent shows what exactly it will do and waits for your "yes". Before editing an important file it keeps a copy. Instructions it finds inside files or web pages are treated as text, not orders.

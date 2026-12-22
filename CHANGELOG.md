@@ -2,6 +2,10 @@
 
 An agent updating an installed harness compares its version (`state.toml` → `base.version`) with this list and shows the user the difference. It replaces nothing by itself.
 
+## 0.5.2 — R0 removed
+
+- R0 (provider rules and the law come first) is removed as a separate rule: its stop-and-cite step got in the way of ordinary lawful work. The precedence lines in START-HERE.md and core/RULES.md are unchanged: the provider's rules, the law and the environment's limits still come first. The other rules keep their numbers, R1–R12; the number R0 is not reused. Changed: core/RULES.md, core/FOR-THE-USER.md, core/SELF-IMPROVEMENT.md.
+
 ## 0.5.1 — R0 follows the user's word
 
 - R0 (provider rules and the law) no longer overrides the user: like R1 and R2, it can be weakened only by the user, in their own words. The rule's text is unchanged, and self-improvement still never proposes weakening it. The provider's rules and the law themselves still come first in the precedence; what the user can now waive is the kit's R0 step (stop, name the rule, link the source). Changed: the precedence lines in START-HERE.md and core/RULES.md.

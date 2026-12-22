@@ -41,7 +41,7 @@ One session runs it, after the user's "yes".
 1. **Errors.** For each entry in the list: a violation of an existing rule → record it in `ledger.md` and decide by the ladder (section 3); otherwise, a new pattern → propose a new rule (with its *Why* in RULES.md and a plain-language block in FOR-THE-USER.md) or a clearer one; a one-off → just mark it. Append `| REVIEWED YYYY-MM-DD: <what was done>`.
 2. **Wiki and registry.** Broken links and duplicates; registry and `wiki/projects.md` agree; abandoned projects are archived only with the user's "yes".
 3. **Mechanisms.** Every hook, script or checklist from `ledger.md` still fires; a broken one stops counting and its rule goes a step down.
-4. **Rules that don't work.** A rule unused for several reviews that costs time — propose removing it (never R0, R1, R2 or other protections for irreversible actions and secrets). Prefer one general rule to several special cases.
+4. **Rules that don't work.** A rule unused for several reviews that costs time — propose removing it (never R1, R2 or other protections for irreversible actions and secrets). Prefer one general rule to several special cases.
 5. **Recipes.** Occasions in `log.md` for recipes not yet offered — propose them.
 
 **End**, in this order:
